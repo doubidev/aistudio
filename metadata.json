@@ -1,0 +1,6 @@
+{
+  "name": "Surge 6 iOS 海外用户配置工作台",
+  "description": "专为海外华人、留学生与跨境用户打造的 Surge 6 iOS 配置文件可视化生成、分流模拟与导出工具。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
